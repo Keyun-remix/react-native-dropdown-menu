@@ -1,0 +1,53 @@
+{
+  "name": "react-native-dropdown-menu",
+  "version": "1.0.0",
+  "description": "A performant, fully customizable dropdown menu for React Native with single/multi-select, search, auto-positioning, and chip display.",
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "files": [
+    "lib/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "prepare": "npm run build",
+    "clean": "rm -rf lib",
+    "lint": "eslint src/",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "react-native",
+    "dropdown",
+    "picker",
+    "select",
+    "multi-select",
+    "searchable",
+    "dropdown-menu",
+    "combobox",
+    "ios",
+    "android"
+  ],
+  "author": "Keyun <your-email@example.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YOUR_USERNAME/react-native-dropdown-menu.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YOUR_USERNAME/react-native-dropdown-menu/issues"
+  },
+  "homepage": "https://github.com/YOUR_USERNAME/react-native-dropdown-menu#readme",
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-native": ">=0.72.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-native": "^0.72.0",
+    "react": "19.1.1",
+    "react-native": "0.82.1",
+    "typescript": "^5.9.0"
+  }
+}

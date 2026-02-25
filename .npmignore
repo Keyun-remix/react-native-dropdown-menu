@@ -1,0 +1,17 @@
+# Source (types are published via lib/)
+src/
+example/
+.github/
+
+# Config
+tsconfig.json
+tsconfig.build.json
+babel.config.js
+.eslintrc*
+.prettierrc*
+
+# Dev
+.vscode/
+.idea/
+.DS_Store
+*.log
